@@ -1,7 +1,7 @@
 # Conflict Plan
 
 **What will be your group’s process to resolve conflict, when it arises?**
-LET EACH OTHER KNOW WE’RE FRUSTRATED WITH CAPS FOR HUMOR’S SAKE
+* LET EACH OTHER KNOW WE’RE FRUSTRATED WITH CAPS FOR HUMOR’S SAKE
 
 **Team meeting**
 * Talk about pros and cons 

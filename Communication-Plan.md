@@ -1,4 +1,4 @@
-**Communication Plan**
+#Communication Plan
 
 What hours will you be available to communicate?
 

@@ -37,7 +37,7 @@ Team Member Availability:
 
 **How will you ensure that you are creating a safe environment where everyone feels comfortable speaking up?**
 
-> What does a safe environment look like to you? 
+What does a safe environment look like to you? 
 
 * Lana: patience for questions if I don’t understand
 * Errol: judgment free zone 

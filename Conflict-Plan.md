@@ -3,7 +3,7 @@
 **What will be your group’s process to resolve conflict, when it arises?**
 LET EACH OTHER KNOW WE’RE FRUSTRATED WITH CAPS FOR HUMOR’S SAKE
 
-**Team meeting **
+**Team meeting**
 * Talk about pros and cons 
 * Team vote
 * If held up by 4th person vote, then decide on 3

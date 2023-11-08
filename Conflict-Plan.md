@@ -14,13 +14,13 @@
 * Rating 1-5 - how are you feeling about the team
 
 **How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?**
-Ask each other for help all the time
-Have patience with each other
-Look at it like if one person doesn’t understand the team doesn’t understand
+* Ask each other for help all the time
+* Have patience with each other
+* Look at it like if one person doesn’t understand the team doesn’t understand
 
 **How will you raise concerns to members who are not adequately contributing?**
-Say something like “hey, ____, how are you feeling? It seems like you’re ____.”
-Touch base on this in daily meeting
+* Say something like “hey, ____, how are you feeling? It seems like you’re ____.”
+* Touch base on this in daily meeting
 
 **How and when will you escalate the conflict if your resolution attempts are unsuccessful?**
 Person to person

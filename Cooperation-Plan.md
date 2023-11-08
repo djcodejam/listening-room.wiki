@@ -7,7 +7,7 @@
 
 * Errol Vidad: ***Solid to contribute in all areas, project management***
 
-Christopher Acosta: ***JavaScript***
+* Christopher Acosta: ***JavaScript***
 
 **How can you best utilize these strengths in the execution of your project?**
 1. Encourage each other
@@ -17,13 +17,13 @@ Christopher Acosta: ***JavaScript***
 
 **In which professional competencies do you each want to develop greater strength?**
 
-Chris: *Business perspective*
+* Chris: *Business perspective
 
-Lana: *JavaScript/ Technical*
+* Lana: *JavaScript/ Technical
 
-Natalie: *Technical collaboration*
+* Natalie: *Technical collaboration
 
-Errol: *Quality and level of excellence*
+* Errol: *Quality and level of excellence
 
 **Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?**
 - Conducting daily standups

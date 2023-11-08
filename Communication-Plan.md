@@ -1,14 +1,23 @@
-Communication Plan
+**Communication Plan**
+
 What hours will you be available to communicate?
-Chris: whenever 24/7
-Lana: 8:30am - 10pm Pacific with about an hour out in evening 
-Natalie: 6am - midnight Pacific
-Errol: flex
-Standup - 1pm Pacific 
+
+Team Member Availability:
+> * Chris: whenever 24/7
+> * Lana: 8:30am - 10pm Pacific with about an hour out in evening 
+> * Natalie: 6am - midnight Pacific
+> * Errol: flex
+
+* Standup - 1pm Pacific 
+
 What platforms will you use to communicate (ie. Slack, phone …)?
-Slack
+
+> * Slack
+
 How often will you take breaks?
-As needed 
+
+> * As needed 
+
 What is your plan if you start to fall behind?
 Simply
 Caffeine

@@ -4,14 +4,14 @@
 LET EACH OTHER KNOW WE’RE FRUSTRATED WITH CAPS FOR HUMOR’S SAKE
 
 **Team meeting **
-Talk about pros and cons 
-Team vote
-If held up by 4th person vote, then decide on 3
-Mediation by John if tie
+* Talk about pros and cons 
+* Team vote
+* If held up by 4th person vote, then decide on 3
+* Mediation by John if tie
 
 **What will your team do if one person is taking over the project and not letting the other members contribute?**
-Say something like “hey, ____, are you feeling stressed? It seems like you’re going off in your own direction.”
-Rating 1-5 - how are you feeling about the team
+* Say something like “hey, ____, are you feeling stressed? It seems like you’re going off in your own direction.”
+* Rating 1-5 - how are you feeling about the team
 
 **How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?**
 Ask each other for help all the time
